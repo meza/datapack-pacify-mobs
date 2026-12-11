@@ -89,4 +89,5 @@ jobs:
             datapack
           game-versions: |
             26.3
+            26.4
           game-version-filter: releases
